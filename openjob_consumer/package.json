@@ -1,0 +1,19 @@
+{
+  "name": "openjob-consumer",
+  "version": "1.0.0",
+  "description": "Consumer app for OpenJob API",
+  "main": "src/consumer.js",
+  "scripts": {
+    "start": "node src/consumer.js",
+    "start:dev": "nodemon src/consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^1.0.7",
+    "dotenv": "^16.4.7",
+    "nodemailer": "^8.0.7",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
